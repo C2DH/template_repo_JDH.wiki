@@ -85,7 +85,8 @@ You can  also check our guidelines and follow the video tutorial :
 
 If you want to see how your Jupyter Notebook is rendering on Journal Of Digital History website, then you can use our [Preview Notebook page](https://journalofdigitalhistory.org/en/notebook-viewer-form).
 
-<img width="1088" height="789" alt="Screenshot 2026-05-29 at 14 52 41" src="https://github.com/user-attachments/assets/ac8256d7-3b40-4b92-a170-deebf570f723" />
+<img width="932" height="439" alt="Screenshot 2026-05-29 at 14 52 41" src="https://github.com/user-attachments/assets/5df8347c-9e65-4f4d-99c4-bda47444982a" />
+
 
 ---
 
