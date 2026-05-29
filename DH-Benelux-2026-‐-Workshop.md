@@ -81,6 +81,12 @@ You can  also check our guidelines and follow the video tutorial :
 
 <img width="892" height="969" alt="palette_tag" src="https://github.com/user-attachments/assets/cd14ff01-88ee-4513-827e-c2cbffa3bb2b" />
 
+### 4. JDH notebook viewer
+
+If you want to see how your Jupyter Notebook is rendering on Journal Of Digital History website, then you can use our [Preview Notebook page](https://journalofdigitalhistory.org/en/notebook-viewer-form).
+
+<img width="1088" height="789" alt="Screenshot 2026-05-29 at 14 52 41" src="https://github.com/user-attachments/assets/ac8256d7-3b40-4b92-a170-deebf570f723" />
+
 ---
 
 ## Part 2: Choose Your Track (15:30 onwards)
@@ -312,7 +318,7 @@ nltk.download('punkt_tab')
 
 - a section which explains [how to use the AI API](https://journalofdigitalhistory.org/en/article/JZx9gw7iwGxb?idx=17)
 - on [JDH](https://journalofdigitalhistory.org/en/article/JZx9gw7iwGxb)
-- [Github Repository](https://github.com/jdh-observer/JZx9gw7iwGxb
+- [Github Repository](https://github.com/jdh-observer/JZx9gw7iwGxb)
 
 **Set up your LLM API key** using this resource: [https://github.com/jdh-observer/JZx9gw7iwGxb/blob/main/media/revised_original_transcript_formatted.txt](https://github.com/jdh-observer/JZx9gw7iwGxb/blob/main/media/revised_original_transcript_formatted.txt)
 
