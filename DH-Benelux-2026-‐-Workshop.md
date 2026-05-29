@@ -115,11 +115,11 @@ You'll analyze transcribed conversations. Here's an example:
 
 
 **What to do:**
-- Tag dialogues using: **`dialog-identifier-*`** (replace `*` with a unique identifier)
+- Tag dialogues using: **`dialog-identifier-*`** (replace `identifier` with a unique identifier like `dialogue-dhbenelux-*`)
 - See [JDH styling guidelines](https://journalofdigitalhistory.org/en/guidelines/AuthorGuideline-styling?idx=13) for the list of all tags that we use
 
 **💡 Hint:** These tags help organize and reference specific documents like conversation in your article.
-`
+
 #### Step 2: Insert Audio Files
 
 **Version 1: Basic Audio Playback**
@@ -133,7 +133,7 @@ import IPython.display as ipd
 ipd.Audio('media/Audio_Fragments/AT_AUDIOCUT_1.m4v')
 ```
 
-**Tag:** Add `sound-identifier-*` to your audio elements.
+**Tag:** Add `sound-identifier-*` to your audio elements (same principle as for the `dialog-identifier-*` seen before ☝️).
 
 **💡 Hint:** This simple approach is perfect for letting readers listen to your audio clips directly in the notebook.
 
