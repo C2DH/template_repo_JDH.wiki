@@ -23,6 +23,7 @@
 | ------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Local installation        | Advanced users | 1. Use your own Python/Conda setup <br>2. Clone the template (as we did in step 2.) <br>3. Launch from a terminal in the directory the Jupyter Lab application with `jupyter lab`<br>4. Install [jupyterlab-citation-manager](https://pypi.org/project/jupyterlab-citation-manager/)                                               |
 | [Jupyter Stack](https://github.com/C2DH/journal-of-digital-history-jupyter-stack) with Docker | Beginners      | 1. Docker container with pre-installed tools<br>2. Clone the container with [Jupyter Stack](https://github.com/C2DH/journal-of-digital-history-jupyter-stack)<br>3. Mount the container with `docker compose up` in Terminal<br>4. Insert your Zotero API key in the popping window<br>3. Run `article.ipynb` from the Work directory |
+
 💡 If at some point you are lost during the workshop, do not forget to ask for help 😃
 
 You can  also check our guidelines and follow the video tutorial : 
@@ -54,9 +55,8 @@ You can  also check our guidelines and follow the video tutorial :
 
 **What you need to do:**
 - Clone the template repository to your computer using Git by using the green `Code` button
-![[Screenshot 2026-05-29 at 11.20.22.png]]
-![[Screenshot 2026-05-29 at 11.20.29.png]]
-
+<img width="927" height="59" alt="Screenshot 2026-05-29 at 11 20 22" src="https://github.com/user-attachments/assets/7ccd05ce-2ff0-4960-81ba-61300302c407" />
+<img width="424" height="349" alt="Screenshot 2026-05-29 at 11 20 29" src="https://github.com/user-attachments/assets/fe7140c3-7326-4f71-a833-a864d08cf217" />
 
 - Familiarize yourself with the **README formatting** (written in Markdown)
 	- You can even create your own markdown file in your new Github repository
@@ -67,7 +67,7 @@ You can  also check our guidelines and follow the video tutorial :
 - Learn about Git basics: **commits** and **push** operations 
 - Launch a Binder environment using the button in the README
 
-![[Screenshot 2026-05-29 at 11.22.37.png]]
+<img width="733" height="186" alt="Screenshot 2026-05-29 at 11 22 37" src="https://github.com/user-attachments/assets/9602a46b-399b-4fdc-909c-c7a3fb5c38b8" />
 
 **💡 Hint:**  The Binder button lets you run code in the cloud without installing anything locally!
 
@@ -79,7 +79,7 @@ You can  also check our guidelines and follow the video tutorial :
 
 - Explore the **Tag Palette** in Jupyter Lab (click on the 2 wheels icon in right-top corner) 
 
-![[palette_tag.png]]
+<img width="892" height="969" alt="palette_tag" src="https://github.com/user-attachments/assets/cd14ff01-88ee-4513-827e-c2cbffa3bb2b" />
 
 ---
 
