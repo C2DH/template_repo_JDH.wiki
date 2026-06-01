@@ -37,7 +37,7 @@ You can  also check our guidelines and follow the video tutorial :
  - *You can use different tools to have Python on your machine. Choose one of them :* 
 	 - *[Conda](https://docs.conda.io/projects/conda/en/latest/index.html) can help for managing [Python](https://www.python.org/downloads/) environments*
 	 - *[Python](https://www.python.org/downloads/) official website*
-	 - *[Uv](https://docs.astral.sh/uv/guides/install-python/) a very fast installer* 
+	 - *[Uv](https://docs.astral.sh/uv/guides/install-python/) a very fast installer* (dedicated page to [work with Jupyter](https://docs.astral.sh/uv/guides/integration/jupyter/#using-jupyter-with-a-non-project-environment))
 
 **What you need to do:**
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
