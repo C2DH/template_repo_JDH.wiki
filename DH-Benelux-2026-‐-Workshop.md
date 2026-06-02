@@ -275,7 +275,7 @@ console.print(output_text, width=console.size.width)
 
 ---
 
-**Version 2: Natural Language Processing 
+**Version 2: Natural Language Processing**
 
 📖 **Article used as a reference:**
 
