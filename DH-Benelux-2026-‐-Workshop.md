@@ -12,7 +12,7 @@
 
 ## Word of our editorial manager
 
-[Link to Editor's Slides](https://docs.google.com/presentation/d/15NB_ckiD1ia4HvnaYMUtCIQT3Dl572VVjXUa5k-b3fc/edit?usp=sharing)
+[Link to Editor's Slides](https://docs.google.com/presentation/d/10WMetOlmQxw5EUBoSsC587nhPYDwYd2rOFnwLdcIluY/edit?slide=id.gb8edf9a515_5_0#slide=id.gb8edf9a515_5_0)
 
 ## Part 1: Environment Setup (14:20 – 15:30)
 
