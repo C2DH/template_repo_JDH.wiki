@@ -14,7 +14,12 @@
 
 [Link to Editor's Slides](https://docs.google.com/presentation/d/10WMetOlmQxw5EUBoSsC587nhPYDwYd2rOFnwLdcIluY/edit?slide=id.gb8edf9a515_5_0#slide=id.gb8edf9a515_5_0)
 
-## Part 1: Environment Setup
+## Part 1: GitHub 's template
+
+- Presentation of the repository's structure
+- Overview how GitHub is used during all the process 
+
+## Part 2: Environment Setup
 
 **What you need to do:**
 - Choose your setup approach
