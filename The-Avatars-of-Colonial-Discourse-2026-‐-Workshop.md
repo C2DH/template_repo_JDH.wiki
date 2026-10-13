@@ -182,14 +182,22 @@ There are several ways to write inside a `.ipynb` file:
 
 
 1. Create your own repository based on the [JDH's template](https://github.com/C2DH/template_repo_JDH)(see above in the Git section).
-3. Log in to your institution's or organization's JupyterHub instance (*for the workshop, we have two users account available, do not hesitate to ask to us*)
-4. Open a terminal from the Jupyter interface!
+
+
+2. Log in to your institution's or organization's JupyterHub instance (*for the workshop, we have two users account available, do not hesitate to ask to us*)
+
+3. Open a terminal from the Jupyter interface!
 <img width="1358" height="837" alt="Screenshot 2026-10-13 at 14 37 53" src="https://github.com/user-attachments/assets/0b7cb388-326b-4c69-86f0-9ab869149e6f" />
+
 4. Clone your repository with `git clone <repo-url>`(see above for more details)
 ![github_clone](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/github_clone.png)
+
 5. Install dependencies with `pip install -r requirements.txt`
+
 6. Install the citation-manger plugin by using the command line with `pip install jupyterlab-citation-manager`.
+
 7. Open `article.ipynb` from the file explorer and run it.
+
 8. Resynchronize with GitHub repository - you need to create a personal access tokens (classic).
 ![github_token](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/github_token.png)
 
