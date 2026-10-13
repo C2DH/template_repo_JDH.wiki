@@ -23,8 +23,7 @@
 ### What is a Jupyter Notebook ? 
 
 A Jupyter Notebook is a file format where you can mix text written in Markdown and Python code by using cells.
-
-![Screenshot 2026-10-13 at 15.04.59](https://hackmd.io/_uploads/H1OchiojMx.png)
+<img width="1121" height="371" alt="Screenshot 2026-10-13 at 15 04 59" src="https://github.com/user-attachments/assets/0014242a-da00-4fd7-b60b-b31c148e20d7" />
 
 To execute **one selected cell** you can use the shortcut `cmd+shift` or `ctrl+shift` or by clicking on the :arrow_forward:.
 
@@ -61,25 +60,24 @@ To have Git on your machine, you can :
 
 **What you need to do:**
 
-1. First, you need to click ont he button `Use this template` and select `Create a new repository` 
-![Screenshot 2026-10-13 at 11.40.09](https://hackmd.io/_uploads/Bya53uioGx.png)
-2. It will bring you to a page where you can configure your new repository. choose the **name**, add a **description** and switch the visibility to **private**. 
-![Screenshot 2026-10-13 at 11.43.46](https://hackmd.io/_uploads/H1Qvpuoofg.png)
-3.Once you have your repository created based on our JDH template, you can clone it to your computer by using Git. Click on the `<> Code` green button. If you do not have any SSH configure for GitHub, you can copy/paste the HTTPS link and add it to `git clone <https link>` in your terminal. Or you can use GitHub Desktop.
-![Screenshot 2026-10-13 at 11.46.03](https://hackmd.io/_uploads/rJvyROijfx.png)
+1. First, you need to click ont he button `Use this template` and select `Create a new repository`. 
+<img width="1236" height="220" alt="Screenshot 2026-10-13 at 11 40 09" src="https://github.com/user-attachments/assets/25231a12-85d1-482c-8c84-07b262456d6d" />
+
+2. It will bring you to a page where you can configure your new repository. Choose the **name**, add a **description** and switch the visibility to **private**. 
+<img width="772" height="1049" alt="67f6586f-a06f-4fb6-ac38-6ef5a18767aa" src="https://github.com/user-attachments/assets/d730f239-1bfa-4966-885c-6bd2e9e5b61e" />
+
+3. Once you have your repository created based on our JDH template, you can clone it to your computer by using Git. Click on the `<> Code` green button. If you do not have any SSH configure for GitHub, you can copy/paste the HTTPS link and add it to `git clone <https link>` in your terminal. Or you can use GitHub Desktop.
+<img width="372" height="342" alt="1a1d2267-c514-4ee2-a5eb-2582c76b140f" src="https://github.com/user-attachments/assets/2e340d92-3783-4969-9f4c-c99ce1062ced" />
 
 
-
-- Do not hesitate, to familiarize yourself with the **README file** (written in Markdown).
+Do not hesitate, to familiarize yourself with the **README file** (written in Markdown).
 	- You can even create your own markdown file in your new Github repository
 	- A good resource to be familiar with the [Markdown syntax](https://www.markdownguide.org/basic-syntax/)
 
 > **💡 Hint:** Markdown is a simple formatting language. Use `#` for headings, `**text**` for bold, `*text*` for italic, and `-` for bullet points. We can also create Tables in Markdown or add links (actually this whole tutorial is written in Markdown) 😉 
 
 You can launch a Binder environment using the button in the README
-
-![Screenshot 2026-10-13 at 11.51.35](https://hackmd.io/_uploads/SJVVkFosGe.png)
-
+<img width="663" height="103" alt="c0869a91-5b99-42f0-9dd4-b80bad4f9f67" src="https://github.com/user-attachments/assets/ed0370e4-62e6-4eef-848d-0f6f59a53b9c" />
 
 > **💡 Hint:**  The Binder button lets you run code in the cloud without installing anything locally!
 
@@ -126,7 +124,6 @@ There are several ways to write inside a `.ipynb` file:
 
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
-
 > ⚠️ *If you choose the Docker installation, then Python is already integrated inside the container* 😉
 
 > **💡 Hint:** You can  also check our guidelines and follow the video tutorial : 
@@ -134,21 +131,28 @@ There are several ways to write inside a `.ipynb` file:
 > - [Windows](https://journalofdigitalhistory.org/en/guidelines/AuthorGuideline-windows)
 
 2. You need then to **clone the Jupyter stack**. You can find the repository [here](https://github.com/C2DH/journal-of-digital-history-jupyter-stack). Follow the instruction described above to know how to clone it.  
-3. Then with the terminal goes to the directory where you cloned with `cd ~/path/to/your/directory`.
-4. And then do a `docker compose up` in the terminal, once you are in the right directory. It will launch the container.
-5. Launch the Docker Desktop app. You should have a list of containers running (or not). Normally the container `journal-of-digital-history-jupyter-stack` should be listed there. 
-![Screenshot 2026-10-13 at 12.11.03](https://hackmd.io/_uploads/BkIpQYjjfx.png)
-6. Launch the jupyterlab by clicking on the localhost port in the Docker Desktop app.
-![Screenshot 2026-10-13 at 12.22.33](https://hackmd.io/_uploads/S1-RLFjoMl.png)
-7. In your browser, you should have a window opened which ask you for a token.
-![Screenshot 2026-10-13 at 12.24.42](https://hackmd.io/_uploads/HJPEPFiiGl.png)
-8. To find the token, go back to Docker Desktop app, click on the 3 vertical dots `Show container actions` and then select `View details`
-![Screenshot 2026-10-13 at 12.26.59](https://hackmd.io/_uploads/B1I9vtsizg.png)
-9. Then copy/paste the token to previous browser window (see on following screenshot where you can find the token.)
-![Screenshot 2026-10-13 at 12.28.05](https://hackmd.io/_uploads/B1o6wtssfx.png)
-10. And normally, then you should see the jupyter notebook in the Jupyter Lab interface :) 
-![Screenshot 2026-10-13 at 12.30.16](https://hackmd.io/_uploads/BkQvOKjsfe.png)
 
+3. Then with the terminal goes to the directory where you cloned with `cd ~/path/to/your/directory`.
+
+4. And then do a `docker compose up` in the terminal, once you are in the right directory. It will launch the container.
+
+5. Launch the Docker Desktop app. You should have a list of containers running (or not). Normally the container `journal-of-digital-history-jupyter-stack` should be listed there. 
+<img width="1264" height="708" alt="11c08868-2449-4a5a-b65f-7185e0523212" src="https://github.com/user-attachments/assets/96af5764-a6d9-452d-83c7-dac12a09870f" />
+
+6. Launch the jupyterlab by clicking on the localhost port in the Docker Desktop app.
+<img width="942" height="76" alt="Screenshot 2026-10-13 at 12 22 33" src="https://github.com/user-attachments/assets/a737684a-308a-48d8-86d6-dfa0925eeb8a" />
+
+7. In your browser, you should have a window opened which ask you for a token.
+<img width="1412" height="936" alt="Screenshot 2026-10-13 at 12 24 42" src="https://github.com/user-attachments/assets/875cf727-bdb6-4e71-9d1f-237a8ba3d750" />
+
+8. To find the token, go back to Docker Desktop app, click on the 3 vertical dots `Show container actions` and then select `View details`
+<img width="992" height="252" alt="Screenshot 2026-10-13 at 12 26 59" src="https://github.com/user-attachments/assets/73ad64a0-6625-48f2-ba07-c68ff3add18d" />
+
+9. Then copy/paste the token to previous browser window (see on following screenshot where you can find the token.)
+<img width="989" height="611" alt="Screenshot 2026-10-13 at 12 28 05" src="https://github.com/user-attachments/assets/42a3f338-e08c-4595-8118-6cc6038a398c" />
+
+10. And normally, then you should see the jupyter notebook in the Jupyter Lab interface :) 
+<img width="1682" height="1294" alt="Screenshot 2026-10-13 at 12 30 16" src="https://github.com/user-attachments/assets/5fcfc839-c52f-484c-a924-2267f0a68749" />
 
 ### 3. Google Collab
 
@@ -156,44 +160,41 @@ There are several ways to write inside a `.ipynb` file:
 2. Go on [Google Colab](https://colab.research.google.com/).
 3. Link your account with your GitHub account.
 4. Click on **Upload notebook**, select **GitHub** and select your repository.
+![collab_open_github](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/collab_open_github.png)
 
-![Screenshot 2026-10-13 at 11.47.47](https://hackmd.io/_uploads/HJtK0diofx.png)
 5. Select the `article.ipynb` to open it.
 6. Edit it.
 
 > [!WARNING]  
 > Colab opens only the ```.ipynb``` file from a GitHub repository, not the full repository. Therefore the ```media``` folder is not available in the runtime and assets must be loaded through their absolute ```raw.githubusercontent.com``` URL. Please have a look on this example from the JDH guidelines.
->![Screenshot 2026-10-13 at 11.49.54](https://hackmd.io/_uploads/BJtlmKijzx.png)
+> ![example_path](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/example_path.png)
 >On Drive, mounting it (`drive.mount('/content/drive')`) would work, but it  asks each reader to authorize access to their own Google Drive, and the assets would have to be copied there first, which breaks the idea of a self-contained article.
 
 7. Resynchronize with GitHub.
-
-![Screenshot 2026-10-12 at 17.14.33](https://hackmd.io/_uploads/r1dpQtsoMl.png)
+![collab_github](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/collab_github.png)
 
 
 ### 4. Positron
 
-![Screenshot 2026-10-13 at 12.41.41](https://hackmd.io/_uploads/B1DgjKiiGx.png)
-
+...
 
 ### 5. JupyterHub
 
 
 1. Create your own repository based on the [JDH's template](https://github.com/C2DH/template_repo_JDH)(see above in the Git section).
 3. Log in to your institution's or organization's JupyterHub instance (*for the workshop, we have two users account available, do not hesitate to ask to us*)
-4. Open a terminal from the Jupyter interface![Screenshot 2026-10-13 at 14.37.53](https://hackmd.io/_uploads/SJNUUjsiMg.png)
+4. Open a terminal from the Jupyter interface!
+<img width="1358" height="837" alt="Screenshot 2026-10-13 at 14 37 53" src="https://github.com/user-attachments/assets/0b7cb388-326b-4c69-86f0-9ab869149e6f" />
 4. Clone your repository with `git clone <repo-url>`(see above for more details)
-![Screenshot 2026-10-13 at 11.37.45](https://hackmd.io/_uploads/rkEB2OosMl.png)
+![github_clone](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/github_clone.png)
 5. Install dependencies with `pip install -r requirements.txt`
 6. Install the citation-manger plugin by using the command line with `pip install jupyterlab-citation-manager`.
 7. Open `article.ipynb` from the file explorer and run it.
 8. Resynchronize with GitHub repository - you need to create a personal access tokens (classic).
-    
-![Screenshot 2026-10-12 at 16.37.44](https://hackmd.io/_uploads/B17v5Ojofl.png)
+![github_token](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/github_token.png)
 
 9. Do `git add`, `git commit` and `git push` from the terminal.
-    
-![Screenshot 2026-10-12 at 16.40.59](https://hackmd.io/_uploads/Sk9YcuoiMx.png)
+![github_terminal](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/github_terminal.png)
 
 
 ## Part 3 :  Writing Environments for JDH Notebooks - Advantages and Limitations
@@ -237,7 +238,7 @@ Zotero is a tool that can be used to collect and manage your citations whereas C
 **What you need to do for citation-manager:**
 - `pip install jupyterlab-citation-manager`
 - or install it from JupyterLab store by clicking on the puzzle piece icon and select `Yes`. Then you can look in the search for **jupyterlab-citation-manager**. 
-![Screenshot 2026-10-13 at 14.45.09](https://hackmd.io/_uploads/ByGQOiiofe.png)
+<img width="1031" height="772" alt="Screenshot 2026-10-13 at 14 45 09" src="https://github.com/user-attachments/assets/8b2cf982-3cc6-4f01-9fae-d4d69c4d7ff1" />
 
 > [!WARNING]  
 > The installation of the JupyterLab store does not work if you are using JupyterHub. Then you need, to use the command line with `pip`.
