@@ -184,7 +184,21 @@ There are several ways to write inside a `.ipynb` file:
 
 ### 4. Positron
 
-...
+1. Download and install [Positron](https://positron.posit.co/download.html)
+2. From file, **New folder from Git**
+3. Click on **start Session**
+
+![positron_start_session](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/positron_start_session.png)
+
+4. Trust the repository
+
+![positron_trust](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/positron_trust.png)
+
+5. Virtual environnement created
+
+![positron](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/positron.png)
+
+Documentation [here](https://positron.posit.co/tutorial-get-started-ipynb.html)
 
 ### 5. JupyterHub
 
