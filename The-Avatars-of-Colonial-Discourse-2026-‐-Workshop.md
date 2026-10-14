@@ -75,7 +75,7 @@ Do not hesitate, to familiarize yourself with the **README file** (written in Ma
 
 You can launch a Binder environment using the button in the README.
 
-<img width="663" height="103" alt="c0869a91-5b99-42f0-9dd4-b80bad4f9f67" src="https://github.com/user-attachments/assets/ed0370e4-62e6-4eef-848d-0f6f59a53b9c" />
+<img width="176" height="52" alt="Screenshot 2026-10-14 at 09 20 23" src="https://github.com/user-attachments/assets/a1e9d859-39a8-43a9-bd62-b856c9d5c8c1" />
 
 > **💡 Hint:** The Binder button lets you run code in the cloud without installing anything locally!
 
@@ -85,10 +85,10 @@ You can launch a Binder environment using the button in the README.
 
 | Approach                                                                                      | Best For                                         | Core value                                                                                                                                                    |
 | --------------------------------------------------------------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Local installation                                                                            | Hands-on /DIY                                    | Control, but you own the setup and dependencies                                                                                                               |
-| [Jupyter Stack](https://github.com/C2DH/journal-of-digital-history-jupyter-stack) with Docker | Reproducible / Containerized                     | Isolation, portability, a methodology that lasts                                                                                                              |
+| Local installation                                                                            | Hands-on/DIY                                    | Control, but you own the setup and dependencies                                                                                                               |
+| [Jupyter Stack](https://github.com/C2DH/journal-of-digital-history-jupyter-stack) with Docker | Reproducible/Containerized                     | Isolation, portability, a methodology that lasts                                                                                                              |
 | [Google Colab](https://colab.research.google.com/)                                            | TurnKey                                          | Convenience, support, Gemini, GPU, cloud                                                                                                                      |
-| [Positron](https://positron.posit.co/)                                                        | Analyst-first / Polyglot IDE                     | A native data-science IDE for Python and R users: variable and data explorer, plots, console and notebooks in one place, with environment management built in |
+| [Positron](https://positron.posit.co/)                                                        | Analyst-first/Polyglot IDE                     | A native data-science IDE for Python and R users: variable and data explorer, plots, console and notebooks in one place, with environment management built in |
 | JupyterHub                                                                                    | Teams/institutions with a shared, managed server | 1. Log in to your institution's or organization's JupyterHub instance <br>2. Open a terminal from the Jupyter interface <br>3. Clone the repository template with `git clone <repo-url>` <br>4. Install dependencies with `pip install -r requirements.txt` <br>5. Open `article.ipynb` from the file browser and run it |
 
 > 💡 If at some point you are lost during the workshop, do not forget to ask for help 😃
@@ -201,7 +201,7 @@ There are several ways to write inside a `.ipynb` file:
 
 5. Install dependencies with `pip install -r requirements.txt`
 
-6. Install the citation-manger plugin by using the command line with `pip install jupyterlab-citation-manager`.
+6. Install the citation-manager plugin by using the command line with `pip install jupyterlab-citation-manager`.
 
 7. Open `article.ipynb` from the file explorer and run it.
 
@@ -214,20 +214,6 @@ There are several ways to write inside a `.ipynb` file:
 ![github_terminal](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/github_terminal.png)
 
 ## Part 3 : Writing Environments for JDH Notebooks - Advantages and Limitations
-
-
-  | JupyterHub | Local installation | JupyterLab in Docker | Google Colab | Positron
--- | -- | -- | -- | -- | --
-Supported languages | Python , R | Python , R | Python , R | Python | Pyton, R
-Asset insertion | relative/absolute | relative/absolute | relative/absolute | absolute url | relative/absolute
-Cell tags (figures, tables, hermeneutic layer) | ✅ | ✅ | ✅ | ❌  no native UI - edit JSON | ✅
-Metadata used for labelling | ✅ | ✅ | ✅ | ❌ no native UI - edit JSON | ❌ no native UI - edit JSON
-AI assistant | plugin to install - Jupyter AI | plugin to install - Jupyter AI | plugin to install- Jupyter AI | Gemini ✅ | Positron assistant ✅
-Insertion citation | zotero plugin to install | zotero plugin to install | zotero plugin just to insert API key | BibTeX key in a md cell | BibTeX key in a md cell
-GPU | Depends on server | Depends on your machine | Depends on your machine | ✅ Free tier | Depends on your machine
-Who manages the environment | Institution | You | You (container) | Google | You
-
-
 
 ## Part 4: Notebook presentations and wrap up !
 
