@@ -214,6 +214,25 @@ There are several ways to write inside a `.ipynb` file:
    
 ![github_terminal](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/github_terminal.png)
 
+### 6. Notebook.link
+
+You can have an overlook of the template by clicking on the badge
+[![JDH template](https://img.shields.io/badge/notebook-link-e2d610?logo=jupyter&logoColor=white)](https://notebook.link/github/C2DH/template_repo_JDH/commit/94d533eaae132d9b1d0b093d80c1525cdf15c9aa/lab/)
+
+1. Open your browser to the page [Notebook.link](https://notebook.link/)
+2. Connect with your GitHub account
+3. In the home page, clik on New Link button 
+
+![homepage](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/notebook_link_home.png)
+
+4. Fill the form with the information related to your repository created with the JDH's template
+
+![notebook_link_github](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/notebook_link_github.png)
+
+5. Click after to open it 
+
+![notebook_link_jupyter_view](https://raw.githubusercontent.com/C2DH/jdh-notebook/master/examples/img/notebook_link_jupyter_view.png)
+
 ## Part 3 : Writing Environments for JDH Notebooks - Advantages and Limitations
 
 ## Part 4: Notebook presentations and wrap up !
