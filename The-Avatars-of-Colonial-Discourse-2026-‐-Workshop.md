@@ -12,7 +12,7 @@
 
 ## Word of our editorial manager
 
-:link: [Link to Editor's Slides](https://docs.google.com/presentation/d/10WMetOlmQxw5EUBoSsC587nhPYDwYd2rOFnwLdcIluY/edit?slide=id.gb8edf9a515_5_0#slide=id.gb8edf9a515_5_0)
+:link: [Link to Editor's Slides](https://docs.google.com/presentation/d/1d-NbiAT907jA-ldT1jaR4AG36NSO2Mu5BfijCcbhBt4/)
 
 ## Part 1: JDH repository template on GitHub
 
