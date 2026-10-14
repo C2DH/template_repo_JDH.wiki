@@ -4,9 +4,9 @@
 
 |               | Activity                                                                               |
 | ------------- | -------------------------------------------------------------------------------------- |
-| 14:00 - 15:00 | Word of editorial manager                                                              |
-| 15:00 - 15:15 | Coffee break ☕️                                                                        |
-| 15:15 - 16:00 | [Part 1: JDH template repository](https://github.com/C2DH/template_repo_JDH/wiki/The-Avatars-of-Colonial-Discourse-2026-%E2%80%90-Workshop#part-1-jdh-repository-template-on-github) <br> [Part 2: One Notebook many homes - your setup](https://github.com/C2DH/template_repo_JDH/wiki/The-Avatars-of-Colonial-Discourse-2026-%E2%80%90-Workshop#part-2-one-notebook-many-homes---your-setup) <br> |
+| 14:00 - 14:30 | Word of editorial manager                                                              |
+| 14:30 - 15:45 | [Part 1: JDH template repository](https://github.com/C2DH/template_repo_JDH/wiki/The-Avatars-of-Colonial-Discourse-2026-%E2%80%90-Workshop#part-1-jdh-repository-template-on-github) <br> [Part 2: One Notebook many homes - your setup](https://github.com/C2DH/template_repo_JDH/wiki/The-Avatars-of-Colonial-Discourse-2026-%E2%80%90-Workshop#part-2-one-notebook-many-homes---your-setup) <br> |
+| 15:45 - 16:00 | Coffee break ☕️                                                                        |
 | 16:00 - 16:30 | Writing time <br> [Part 3: Writing Environments for JDH - Advantages and Limitations](https://github.com/C2DH/template_repo_JDH/wiki/The-Avatars-of-Colonial-Discourse-2026-%E2%80%90-Workshop#part-3--writing-environments-for-jdh-notebooks---advantages-and-limitations)    |
 | 16:30 - 17:00 | [Part 4: Notebook presentations and wrap up 🚀](https://github.com/C2DH/template_repo_JDH/wiki/The-Avatars-of-Colonial-Discourse-2026-%E2%80%90-Workshop#part-3--writing-environments-for-jdh-notebooks---advantages-and-limitations)                                          |
 
