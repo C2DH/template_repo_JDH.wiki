@@ -251,16 +251,19 @@ You can have an overlook of the template by clicking on the badge
 ## Part 3 : Writing Environments for JDH Notebooks - Advantages and Limitations
 
 
-  | JupyterHub | Local installation | JupyterLab in Docker | Google Colab | Positron
--- | -- | -- | -- | -- | --
-Supported languages | Python , R | Python , R | Python , R | Python | Pyton, R
-Asset insertion | relative/absolute | relative/absolute | relative/absolute | absolute url | relative/absolute
-Cell tags (figures, tables, hermeneutic layer) | ✅ | ✅ | ✅ | ❌  no native UI - edit JSON | ✅
-Metadata used for labelling | ✅ | ✅ | ✅ | ❌ no native UI - edit JSON | ❌ no native UI - edit JSON
-AI assistant | plugin to install - Jupyter AI | plugin to install - Jupyter AI | plugin to install- Jupyter AI | Gemini ✅ | Positron assistant ✅
-Insertion citation | zotero plugin to install | zotero plugin to install | zotero plugin just to insert API key | BibTeX key in a md cell | BibTeX key in a md cell
-GPU | Depends on server | Depends on your machine | Depends on your machine | ✅ Free tier | Depends on your machine
-Who manages the environment | Institution | You | You (container) | Google | You
+
+  | JupyterHub | Local installation | JupyterLab in Docker | Google Colab | Positron | Notebook.link
+-- | -- | -- | -- | -- | -- | --
+Supported languages | Python , R | Python , R | Python , R | Python | Pyton, R | Python,R
+Asset insertion | relative/absolute | relative/absolute | relative/absolute | absolute url | relative/absolute | relative/absolute
+Cell tags (figures, tables, hermeneutic layer) | ✅ | ✅ | ✅ | ❌  no native UI - edit JSON | ✅ | ✅
+Metadata used for labelling | ✅ | ✅ | ✅ | ❌ no native UI - edit JSON | ❌ no native UI - edit JSON | ✅
+AI assistant | plugin to install - Jupyter AI | plugin to install - Jupyter AI | plugin to install- Jupyter AI | Gemini ✅ | Positron assistant ✅ | JupyterLite-AI, using your own API key from most LLM providers
+Insertion citation | zotero plugin to install | zotero plugin to install | zotero plugin just to insert API key | BibTeX key in a md cell | BibTeX key in a md cell | BibTeX key in a md cell
+GPU | Depends on server | Depends on your machine | Depends on your machine | ✅ Free tier | Depends on your machine | ❌  Runs in the browser
+Who manages the environment | Institution | You | You (container) | Google | You | Platform (WebAssembly packages) - Git not available - Cloud storage - Repository limited to 50 MB
+
+
 
 
 
