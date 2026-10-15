@@ -319,4 +319,4 @@ Zotero is a tool that can be used to collect and manage your citations whereas C
 | **5. Resource check** :gear: :writing_hand: | Verify that all URLs, GitHub links and datasets exist and load. Flag hardcoded local paths and personal credentials, and encourage generic, project-level accounts instead of personal ones. | Link and data report  |
 | **6. Reference check**  :writing_hand:  | Verify that every cited reference have mandatory Zotero fields  | Verified bibliography |
 | **7. JDH compliance** :gear: :writing_hand: | Check tags, metadata and asset paths against the guidelines. | Compliance checklist |
-| **8. Feedback to the author by email or on the Github issue** | Iterate until the notebook runs cleanly. | Reviewed, reproducible article |
+| **8. Feedback to the author by email or on the Github issue**  :writing_hand:| Iterate until the notebook runs cleanly. | Reviewed, reproducible article |
