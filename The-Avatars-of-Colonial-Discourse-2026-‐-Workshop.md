@@ -254,7 +254,7 @@ You can have an overlook of the template by clicking on the badge
 
   | JupyterHub | Local installation | JupyterLab in Docker | Google Colab | Positron | Notebook.link
 -- | -- | -- | -- | -- | -- | --
-Supported languages | Python , R | Python , R | Python , R | Python | Pyton, R | Python,R
+Supported languages | Python , R | Python , R | Python , R | Python | Python, R | Python,R
 Asset insertion | relative/absolute | relative/absolute | relative/absolute | absolute url | relative/absolute | relative/absolute
 Cell tags (figures, tables, hermeneutic layer) | ✅ | ✅ | ✅ | ❌  no native UI - edit JSON | ✅ | ✅
 Metadata used for labelling | ✅ | ✅ | ✅ | ❌ no native UI - edit JSON | ❌ no native UI - edit JSON | ✅
