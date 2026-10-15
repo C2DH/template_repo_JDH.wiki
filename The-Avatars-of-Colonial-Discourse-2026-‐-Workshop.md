@@ -17,7 +17,7 @@
 ## Part 1: JDH repository template on GitHub
 
 - **Introduction of each participant**
-- Presentation of the [repository's structure](https://github.com/C2DH/template_repo_JDH)
+- Presentation of the [repository's structure](https://github.com/C2DH/template_repo_JDH) and overview of the template article [![JDH template](https://img.shields.io/badge/notebook-link-e2d610?logo=jupyter&logoColor=white)](https://notebook.link/github/C2DH/template_repo_JDH/commit/94d533eaae132d9b1d0b093d80c1525cdf15c9aa/lab/)
 - Overview about how GitHub is used during all the process
 
 ### What is a Jupyter Notebook ?
