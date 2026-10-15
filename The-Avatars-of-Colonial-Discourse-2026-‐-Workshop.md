@@ -307,3 +307,16 @@ Zotero is a tool that can be used to collect and manage your citations whereas C
 
 > [!WARNING]  
 > The installation of the JupyterLab store does not work if you are using JupyterHub. Then you need, to use the command line with `pip`.
+
+### Technical review pipeline
+
+| Stage | What we do | Output |
+|---|---|---|
+| **1. Repository check** | Confirm the GitHub repository is accessible, follows the JDH template and stays within size limits. | Repository validated |
+| **2. Environment reconstruction** | Collect all package versions, including undeclared imports found by scanning the notebook. Fix the Python version and check package compatibility. | Pinned `requirements.txt` - automatic check GitHub action Nbconvert |
+| **3. Clean execution** | Run the notebook top to bottom in a fresh environment (Binder or Docker), never in my own environment. Keep partial outputs and error traces. | Execution log |
+| **4. Output comparison** | Compare the re-executed outputs with the author's saved outputs, cell by cell with ReviewNB. | List of identical and different cells - Manual|
+| **5. Resource check** | Verify that all URLs, GitHub links and datasets exist and load. Flag hardcoded local paths and personal credentials, and encourage generic, project-level accounts instead of personal ones. | Link and data report  |
+| **6. Reference check** | Verify that every cited reference have mandatory Zotero fields  | Verified bibliography |
+| **7. JDH compliance** | Check tags, metadata and asset paths against the guidelines. | Compliance checklist |
+| **8. Feedback to the author by email or on the Github issue** | Iterate until the notebook runs cleanly. | Reviewed, reproducible article |
