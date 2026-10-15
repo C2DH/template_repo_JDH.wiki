@@ -16,6 +16,7 @@
 
 ## Part 1: JDH repository template on GitHub
 
+- **Introduction of each participant**
 - Presentation of the [repository's structure](https://github.com/C2DH/template_repo_JDH)
 - Overview about how GitHub is used during all the process
 
