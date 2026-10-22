@@ -2,17 +2,17 @@
 
 ## Agenda
 
-|               | Activity                                                                                                                                                                                                                                         |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 16:00 - 16:30 | Présentation de l'équipe, du site web et de l'aspect éditorial                                                                                                                                                                                   |
-| 16:30 - 17:00 | Partie 1: Environnement d'écriture                                                                                                                                                                                                               |
-| 17:00 - 17:10 | Pause café ☕️                                                                                                                                                                                                                                    |
-| 17:10 - 17:30 | Partie 2: <br> - Comment valorisé le travail d'ingénieur de recherche par la couche herméneutique et la couche code & data ? <br> - Reproduction des articles <br> - Manque d'homogénéisation des pratiques sur les outils (exemple de Git) <br> |
-| 17:30 - 18:00 | Finalisation des notebooks et partage des articles <br> Visualisation des fingerprints                                                                                                                                                           |
+|               | Activité                                                                                                                                                                                                                                                 |
+| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 16:00 - 16:30 | Présentation de l'équipe, du site web et de l'aspect éditorial                                                                                                                                                                                           |
+| 16:30 - 17:00 | **Partie 1 : Environnement d'écriture**                                                                                                                                                                                                                  |
+| 17:00 - 17:10 | Pause café ☕️                                                                                                                                                                                                                                            |
+| 17:10 - 17:30 | **Partie 2 : <br> 1. Comment valorisé le travail d'ingénieur de recherche par la couche herméneutique et la couche code & data ? <br> 2. Reproduction des articles <br> 3. Manque d'homogénéisation des pratiques sur les outils (exemple de Git) <br>** |
+| 17:30 - 18:00 | Finalisation des notebooks et partage des articles <br> Visualisation des fingerprints                                                                                                                                                                   |
 
 ## Liens utiles :link:
 
-- [Notre présentation](https://docs.google.com/presentation/d/1d-NbiAT907jA-ldT1jaR4AG36NSO2Mu5BfijCcbhBt4/)
+- [Présentation de l'équipe](https://docs.google.com/presentation/d/1PqwDINCiAVqIeQUau3XfODdSMCjgR_G6znpOSzLZS2Y/edit?usp=sharing)
 
 ### Journal of Digital History
 
@@ -25,7 +25,7 @@
 
 - [Le modèle de répertoire](https://github.com/C2DH/template_repo_JDH)
 
-## Partie 1 : Environnement d'écriture
+## Partie 1 : Environnement d'écriture 📝
 
 **What you need to do:** Choose your setup approach.
 
@@ -38,25 +38,27 @@
 | [JupyterHub](https://github.com/C2DH/template_repo_JDH/wiki/The-Avatars-of-Colonial-Discourse-2026-%E2%80%90-Workshop#5-jupyterhub)                                                                         | Équipes/institutions avec un serveur partagé et géré                                             | Un serveur géré pour de nombreux utilisateurs : installation, authentification et ressources centralisées, afin que chaque personne dispose d'un environnement prêt à l'emploi sans rien installer                                   |
 | [Notebook.link](https://github.com/C2DH/template_repo_JDH/wiki/The-Avatars-of-Colonial-Discourse-2026-%E2%80%90-Workshop#6-notebooklink)                                                                    | Auteurs, enseignants et lecteurs souhaitant exécuter ou partager un notebook sans rien installer | Les notebooks s'exécutent entièrement dans le navigateur grâce à JupyterLite et WebAssembly, avec des projets stockés dans le cloud, des liens permanents vers des notebooks partageables, et aucun serveur ni installation requise. |
 
-## Partie 2 : Comment valorisé le travail d'ingénieur de recherche par la couche herméneutique et la couche code & data ?
+## Partie 2
 
-### Comment sourcer un logiciel dans un article ?
+### Partie 2.1 : Comment valorisé le travail d'ingénieur de recherche par la couche herméneutique et la couche code & data ? 📊
+
+#### Comment sourcer un logiciel dans un article ?
 
 - [Tracking and tracing audiovisual reuse: Introducing the Video Reuse Detector](https://journalofdigitalhistory.org/en/article/BuWvtJFxh3wy?idx=26)
 - [In search of an interpretative environment for digital traces: the building of Arvest](https://journalofdigitalhistory.org/en/article/8X2RX68Qavxr)
 
 Se pose aussi dès fois, la question de l'affiliation des auteurs.
 
-### Les entretiens : mise en forme des dialogues
+#### Les entretiens : mise en forme des dialogues
 
 - ["Chronoferencing the Italian-Slovenian Borderlands. Citizen Science, Oral History and Output Criticism"](https://journalofdigitalhistory.org/en/article/6ig87tC5GKjQ?idx=40)
 
-### Intéractivité avec les cartes
+#### Intéractivité avec les cartes
 
 - [""] _un article à rajouter ici_
 - [“Murderous, Unwarrantable, and Very Cold”: Mapping the Rise of Extralegal Collective Killing in the United States, 1783-1865](https://journalofdigitalhistory.org/en/article/8pGzPyTDKBjR?layer=narrative&idx=34)
 
-## Partie 2 : Reproduction des articles
+### Partie 2.2 : Reproduction des articles
 
 | Étape                                                                             | Ce que nous faisons                                                                                                                                                                                                                                                           | Résultat                                                                                            |
 | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
