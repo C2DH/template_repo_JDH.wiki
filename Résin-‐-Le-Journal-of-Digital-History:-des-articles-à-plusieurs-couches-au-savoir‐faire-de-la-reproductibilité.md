@@ -40,7 +40,7 @@
 
 ## Partie 2
 
-### Partie 2.1 : Comment valorisé le travail d'ingénieur de recherche par la couche herméneutique et la couche code & data ? 📊
+### Partie 2.1 : Comment valoriser le travail d'ingénieur de recherche par la couche herméneutique et la couche code & data ? 📊
 
 #### Comment sourcer un logiciel dans un article ?
 
@@ -55,7 +55,7 @@ Se pose aussi dès fois, la question de l'affiliation des auteurs.
 
 #### Intéractivité avec les cartes
 
-- [""] _un article à rajouter ici_
+- ["Secret Societies and Revolving Doors: Using Mapping the Gay Guides to Study LGBTQ Life in the United States, 1965-1989"] (https://journalofdigitalhistory.org/en/article/X3MGSKqAycaT?layer=hermeneutics&idx=36&pidx=36&lh=1187&y=661&pl=narrative)
 - [“Murderous, Unwarrantable, and Very Cold”: Mapping the Rise of Extralegal Collective Killing in the United States, 1783-1865](https://journalofdigitalhistory.org/en/article/8pGzPyTDKBjR?layer=narrative&idx=34)
 
 ### Partie 2.2 : Reproduction des articles
