@@ -2,13 +2,13 @@
 
 ## Agenda
 
-|               | Activité                                                                                                                                                                                                                                                 |
-| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 16:00 - 16:30 | Présentation de l'équipe, du site web et de l'aspect éditorial                                                                                                                                                                                           |
-| 16:30 - 17:00 | **Partie 1 : Environnement d'écriture**                                                                                                                                                                                                                  |
-| 17:00 - 17:10 | Pause café ☕️                                                                                                                                                                                                                                            |
-| 17:10 - 17:30 | **Partie 2 : <br> 1. Comment valorisé le travail d'ingénieur de recherche par la couche herméneutique et la couche code & data ? <br> 2. Reproduction des articles <br> 3. Manque d'homogénéisation des pratiques sur les outils (exemple de Git) <br>** |
-| 17:30 - 18:00 | Finalisation des notebooks et partage des articles <br> Visualisation des fingerprints                                                                                                                                                                   |
+|               | Activité                                                                                                                                                                                                                                                  |
+| ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 16:00 - 16:30 | Présentation de l'équipe, du site web et de l'aspect éditorial                                                                                                                                                                                            |
+| 16:30 - 17:00 | **Partie 1 : Environnement d'écriture**                                                                                                                                                                                                                   |
+| 17:00 - 17:10 | Pause café ☕️                                                                                                                                                                                                                                             |
+| 17:10 - 17:30 | **Partie 2 : <br> 1. Comment valoriser le travail d'ingénieur de recherche par la couche herméneutique et la couche code & data ? <br> 2. Reproduction des articles <br> 3. Manque d'homogénéisation des pratiques sur les outils (exemple de Git) <br>** |
+| 17:30 - 18:00 | Finalisation des notebooks et partage des articles <br> Visualisation des fingerprints                                                                                                                                                                    |
 
 ## Liens utiles :link:
 
